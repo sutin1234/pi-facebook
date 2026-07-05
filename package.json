@@ -1,0 +1,40 @@
+{
+  "name": "pi-facebook",
+  "version": "0.1.1",
+  "description": "pi.dev extension — manage Facebook Pages via Graph API",
+  "keywords": [
+    "pi-package",
+    "facebook",
+    "facebook-pages",
+    "graph-api",
+    "pi-extension"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "pi": {
+    "extensions": [
+      ".pi/extensions/pi-facebook.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^3.0.0"
+  },
+  "files": [
+    "README.md",
+    "docs/",
+    ".pi/extensions/",
+    "src/",
+    "package.json"
+  ]
+}
